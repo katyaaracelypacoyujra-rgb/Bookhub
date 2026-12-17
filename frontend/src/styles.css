@@ -1,0 +1,20 @@
+:root { --tinta:#1d2b3a; --fondo:#eef1f4; --verde:#1f7a5a; --rojo:#a63d40; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Verdana, sans-serif; background:var(--fondo); color:var(--tinta); }
+h1, h2, .marca { font-family: Georgia, serif; }
+nav { display:flex; justify-content:space-between; align-items:center; padding:1rem; background:var(--tinta); }
+nav a { color:#fff; } .marca { font-size:1.5rem; text-decoration:none; }
+main { max-width:960px; margin:auto; padding:1rem; }
+.contadores, .filtros, .acciones { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; }
+.filtros input { flex:1 1 220px; }
+input, select, textarea, button { font:inherit; padding:.6rem; border:1px solid #9aa7b4; border-radius:4px; }
+button { background:var(--tinta); color:#fff; cursor:pointer; }
+.peligro { background:var(--rojo); }
+.lista { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:1rem; margin-top:1rem; }
+/* El borde izquierdo imita el lomo del libro y muestra su estado */
+.libro { background:#fff; padding:1rem; color:inherit; text-decoration:none; border-left:12px solid var(--verde); }
+.libro h2 { margin:0; font-size:1.15rem; } .libro strong { color:var(--verde); }
+.prestado { border-color:var(--rojo); } .libro.prestado strong { color:var(--rojo); }
+form, label { display:flex; flex-direction:column; gap:.4rem; }
+form { gap:1rem; max-width:480px; }
+.error { color:var(--rojo); font-weight:bold; }
