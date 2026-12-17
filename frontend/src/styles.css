@@ -1,20 +1,30 @@
-:root { --tinta:#1d2b3a; --fondo:#eef1f4; --verde:#1f7a5a; --rojo:#a63d40; }
+:root { --tinta:#3b2f4a; --crema:#f6efe6; --coral:#e8606a; --verde:#2f8f7a; --amarillo:#f6b84b; --lila:#7d6bb0; }
 * { box-sizing: border-box; }
-body { margin:0; font-family: Verdana, sans-serif; background:var(--fondo); color:var(--tinta); }
-h1, h2, .marca { font-family: Georgia, serif; }
-nav { display:flex; justify-content:space-between; align-items:center; padding:1rem; background:var(--tinta); }
-nav a { color:#fff; } .marca { font-size:1.5rem; text-decoration:none; }
-main { max-width:960px; margin:auto; padding:1rem; }
-.contadores, .filtros, .acciones { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; }
+body { margin:0; font-family:'Trebuchet MS', Verdana, sans-serif; background:var(--crema); color:var(--tinta); }
+nav { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:.9rem 1.25rem; background:#fff; box-shadow:0 4px 18px #3b2f4a14; }
+.marca { font-size:1.5rem; font-weight:bold; color:var(--coral); text-decoration:none; }
+nav a:not(.marca) { background:var(--coral); color:#fff; padding:.55rem 1.1rem; border-radius:99px; text-decoration:none; }
+main { max-width:1000px; margin:auto; padding:1rem; }
+.contadores, .filtros, .acciones { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; }
+.contadores span { background:#fff; padding:.6rem 1rem; border-radius:14px; }
 .filtros input { flex:1 1 220px; }
-input, select, textarea, button { font:inherit; padding:.6rem; border:1px solid #9aa7b4; border-radius:4px; }
-button { background:var(--tinta); color:#fff; cursor:pointer; }
-.peligro { background:var(--rojo); }
-.lista { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:1rem; margin-top:1rem; }
-/* El borde izquierdo imita el lomo del libro y muestra su estado */
-.libro { background:#fff; padding:1rem; color:inherit; text-decoration:none; border-left:12px solid var(--verde); }
-.libro h2 { margin:0; font-size:1.15rem; } .libro strong { color:var(--verde); }
-.prestado { border-color:var(--rojo); } .libro.prestado strong { color:var(--rojo); }
+input, select, textarea, button { font:inherit; color:inherit; background:#fff; padding:.7rem 1rem; border:2px solid #eadfd3; border-radius:18px; }
+button { background:var(--coral); border-color:var(--coral); color:#fff; cursor:pointer; }
+.peligro { background:var(--tinta); border-color:var(--tinta); }
+.lista { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:1.25rem; margin-top:1.25rem; }
+.libro { display:flex; flex-direction:column; gap:.5rem; background:#fff; padding:.8rem; border-radius:22px; color:inherit; text-decoration:none; box-shadow:0 8px 22px #3b2f4a14; transition:transform .2s; }
+.libro:hover { transform:translateY(-4px); }
+/* El título forma la portada de cada libro, con separador amarillo */
+.libro h2 { position:relative; display:flex; align-items:center; justify-content:center; min-height:190px; margin:0; padding:1rem; text-align:center; font:bold 1.1rem Georgia, serif; color:#fff; background:var(--coral); border-left:10px solid #0003; border-radius:6px 14px 14px 6px; }
+.libro:nth-child(4n+2) h2 { background:var(--lila); }
+.libro:nth-child(4n+3) h2 { background:var(--verde); }
+.libro:nth-child(4n) h2 { background:#3f7fa6; }
+.libro h2::after { content:""; position:absolute; right:14px; bottom:-10px; width:14px; height:34px; background:var(--amarillo); clip-path:polygon(0 0,100% 0,100% 100%,50% 75%,0 100%); }
+.libro p { margin:.4rem 0 0; font-size:.9rem; }
+.libro strong { align-self:flex-start; padding:.25rem .8rem; border-radius:99px; font-size:.8rem; background:#dcf1ea; color:#1d6654; }
+.prestado strong { background:#fde0e2; color:#a8303b; }
+article, form { background:#fff; padding:1.25rem; border-radius:22px; }
+article form { padding:0; }
 form, label { display:flex; flex-direction:column; gap:.4rem; }
 form { gap:1rem; max-width:480px; }
-.error { color:var(--rojo); font-weight:bold; }
+.error { color:#a8303b; font-weight:bold; }
