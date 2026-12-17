@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "titulo": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "categoria": "novela",
+    "anio": 1967,
+    "descripcion": "Obra de novela de Gabriel García Márquez.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 2,
+    "titulo": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "categoria": "novela",
+    "anio": 1605,
+    "descripcion": "Obra de novela de Miguel de Cervantes.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 3,
+    "titulo": "Raza de bronce",
+    "autor": "Alcides Arguedas",
+    "categoria": "novela",
+    "anio": 1919,
+    "descripcion": "Obra de novela de Alcides Arguedas.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 4,
+    "titulo": "Juan de la Rosa",
+    "autor": "Nataniel Aguirre",
+    "categoria": "historia",
+    "anio": 1885,
+    "descripcion": "Obra de historia de Nataniel Aguirre.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 5,
+    "titulo": "Breve historia del tiempo",
+    "autor": "Stephen Hawking",
+    "categoria": "ciencia",
+    "anio": 1988,
+    "descripcion": "Obra de ciencia de Stephen Hawking.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 6,
+    "titulo": "Cosmos",
+    "autor": "Carl Sagan",
+    "categoria": "ciencia",
+    "anio": 1980,
+    "descripcion": "Obra de ciencia de Carl Sagan.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 7,
+    "titulo": "Sapiens",
+    "autor": "Yuval Noah Harari",
+    "categoria": "historia",
+    "anio": 2011,
+    "descripcion": "Obra de historia de Yuval Noah Harari.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 8,
+    "titulo": "Clean Code",
+    "autor": "Robert C. Martin",
+    "categoria": "tecnología",
+    "anio": 2008,
+    "descripcion": "Obra de tecnología de Robert C. Martin.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 9,
+    "titulo": "El programador pragmático",
+    "autor": "Andrew Hunt y David Thomas",
+    "categoria": "tecnología",
+    "anio": 1999,
+    "descripcion": "Obra de tecnología de Andrew Hunt y David Thomas.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 10,
+    "titulo": "El Hobbit",
+    "autor": "J. R. R. Tolkien",
+    "categoria": "fantasía",
+    "anio": 1937,
+    "descripcion": "Obra de fantasía de J. R. R. Tolkien.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 11,
+    "titulo": "Un mago de Terramar",
+    "autor": "Ursula K. Le Guin",
+    "categoria": "fantasía",
+    "anio": 1968,
+    "descripcion": "Obra de fantasía de Ursula K. Le Guin.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  }
+]
