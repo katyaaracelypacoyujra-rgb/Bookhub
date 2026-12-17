@@ -1,4 +1,4 @@
-const URL = 'http://localhost:4000/api/libros';
+const URL = import.meta.env.PROD ? '/api/libros' : 'http://localhost:4000/api/libros';
 
 export async function api(ruta = '', method = 'GET', body) {
   const res = await fetch(URL + ruta, {
