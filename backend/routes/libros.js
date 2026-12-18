@@ -13,6 +13,7 @@ function validar(body = {}) {
     titulo: texto(body.titulo), autor: texto(body.autor),
     categoria: texto(body.categoria), descripcion: texto(body.descripcion),
     anio: Number(body.anio),
+    portada: texto(body.portada),
   };
   if (!datos.titulo || !datos.autor) return { error: 'Título y autor son obligatorios' };
   if (!Number.isInteger(datos.anio) || datos.anio < 1 || datos.anio > new Date().getFullYear())

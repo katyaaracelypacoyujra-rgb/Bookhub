@@ -8,7 +8,8 @@
     "descripcion": "Obra de novela de Gabriel García Márquez.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/cienanosdesoledad.jpg"
   },
   {
     "id": 2,
@@ -19,7 +20,8 @@
     "descripcion": "Obra de novela de Miguel de Cervantes.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/donquijotedelamancha.jpg"
   },
   {
     "id": 3,
@@ -30,7 +32,8 @@
     "descripcion": "Obra de novela de Alcides Arguedas.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/razadebronce.jpg"
   },
   {
     "id": 4,
@@ -41,7 +44,8 @@
     "descripcion": "Obra de historia de Nataniel Aguirre.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/juandelarosa.jpg"
   },
   {
     "id": 5,
@@ -52,7 +56,8 @@
     "descripcion": "Obra de ciencia de Stephen Hawking.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/brevehistoriadeltiempo.jpg"
   },
   {
     "id": 6,
@@ -63,7 +68,8 @@
     "descripcion": "Obra de ciencia de Carl Sagan.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/cosmos.jpg"
   },
   {
     "id": 7,
@@ -74,7 +80,8 @@
     "descripcion": "Obra de historia de Yuval Noah Harari.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/sapiens.jpg"
   },
   {
     "id": 8,
@@ -85,7 +92,8 @@
     "descripcion": "Obra de tecnología de Robert C. Martin.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/cleancode.jpg"
   },
   {
     "id": 9,
@@ -96,7 +104,8 @@
     "descripcion": "Obra de tecnología de Andrew Hunt y David Thomas.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/elprogramadorpragmatico.jpg"
   },
   {
     "id": 10,
@@ -107,7 +116,8 @@
     "descripcion": "Obra de fantasía de J. R. R. Tolkien.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/hobbit.jpg"
   },
   {
     "id": 11,
@@ -118,8 +128,9 @@
     "descripcion": "Obra de fantasía de Ursula K. Le Guin.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
-  },  
+    "fechaPrestamo": "",
+    "portada": "/portadas/elmagodeterramar.jpg"
+  },
   {
     "id": 12,
     "titulo": "La pluma de miguel: Una aventura en los andes",
@@ -129,9 +140,10 @@
     "descripcion": "Una aventura fantastica entre seres celestiales en los Andes.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
-  }, 
-   {
+    "fechaPrestamo": "",
+    "portada": "/portadas/laplumademiguel.jpg"
+  },
+  {
     "id": 13,
     "titulo": "Juan de la Rosa",
     "autor": "Nataniel Aguirre",
@@ -151,8 +163,9 @@
     "descripcion": "Relata la vida dificil de lso niños trabajadores de El Alto.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
-  },  
+    "fechaPrestamo": "",
+    "portada": "/portadas/ellosnotenianzapato.jpg"
+  },
   {
     "id": 15,
     "titulo": "La leyenda de la papa",
@@ -162,7 +175,8 @@
     "descripcion": "Cuenta el origen de la papa y rescata las tradiciones indidgenas.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/laleyendadelapap.jpg"
   },
   {
     "id": 16,
@@ -173,7 +187,8 @@
     "descripcion": "Narra las dificultades de un joven para continuar sus estudios.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/amargosanosdeunestudiante.jpg"
   },
   {
     "id": 17,
@@ -184,6 +199,7 @@
     "descripcion": "Presenta las aventuras y experiencias de dos niños.",
     "disponible": true,
     "prestadoA": "",
-    "fechaPrestamo": ""
+    "fechaPrestamo": "",
+    "portada": "/portadas/aventuradedosninos.jpg"
   }
 ]
