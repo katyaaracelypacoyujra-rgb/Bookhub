@@ -119,5 +119,71 @@
     "disponible": true,
     "prestadoA": "",
     "fechaPrestamo": ""
+  },  
+  {
+    "id": 12,
+    "titulo": "La pluma de miguel: Una aventura en los andes",
+    "autor": "Isabel Mesa de Inchauste",
+    "categoria": "Novela Juvenil",
+    "anio": 1998,
+    "descripcion": "Una aventura fantastica entre seres celestiales en los Andes.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  }, 
+   {
+    "id": 13,
+    "titulo": "Juan de la Rosa",
+    "autor": "Nataniel Aguirre",
+    "categoria": "Novela historica",
+    "anio": 1885,
+    "descripcion": "Relata la lucha por la independencia de Bolivia.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 14,
+    "titulo": "Ellos no tenian zapatos",
+    "autor": "Antonio Paredes Candia",
+    "categoria": "Novela",
+    "anio": 1989,
+    "descripcion": "Relata la vida dificil de lso niños trabajadores de El Alto.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },  
+  {
+    "id": 15,
+    "titulo": "La leyenda de la papa",
+    "autor": "Elsy Alpire Vaca",
+    "categoria": "leyenda",
+    "anio": 2005,
+    "descripcion": "Cuenta el origen de la papa y rescata las tradiciones indidgenas.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 16,
+    "titulo": "Amargos años de un Estudiante",
+    "autor": "Jaime Aduana Quintana",
+    "categoria": "novela",
+    "anio": 2004,
+    "descripcion": "Narra las dificultades de un joven para continuar sus estudios.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
+  },
+  {
+    "id": 17,
+    "titulo": "Aventuras de dos niños",
+    "autor": "Antonio Paredes Candia",
+    "categoria": "novela",
+    "anio": 1986,
+    "descripcion": "Presenta las aventuras y experiencias de dos niños.",
+    "disponible": true,
+    "prestadoA": "",
+    "fechaPrestamo": ""
   }
 ]
