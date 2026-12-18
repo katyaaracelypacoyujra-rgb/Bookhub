@@ -4,7 +4,7 @@ import { api } from '../api';
 import BookForm from '../components/BookForm';
 import Mensaje from '../components/Mensaje';
 
-const vacio = { titulo: '', autor: '', categoria: '', anio: '', descripcion: '' };
+const vacio = { titulo: '', autor: '', categoria: '', anio: '', descripcion: '', portada: '' };
 
 export default function Formulario() {
   const { id } = useParams(); // si hay id, estamos editando

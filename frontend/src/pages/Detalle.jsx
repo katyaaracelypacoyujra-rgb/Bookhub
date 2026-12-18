@@ -31,6 +31,7 @@ export default function Detalle() {
   return (
     <article>
       <h1>{libro.titulo}</h1>
+      {libro.portada && <img src={libro.portada} alt={libro.titulo} style={{ maxWidth: 220, borderRadius: 12 }} />}
       <p>{libro.autor}, {libro.anio}. {libro.categoria}</p>
       <p>{libro.descripcion}</p>
       <Mensaje error={error} />
